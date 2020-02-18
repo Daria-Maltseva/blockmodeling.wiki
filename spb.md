@@ -191,3 +191,52 @@ Highest value of line:             14.00000000
 ---------------------------------------------------------------------------------------------------
   Total                                                      957    100.0000
 ```
+# Blockmodeling 
+## Structural equivalence (indirect approach)
+Obtained network with line values from 1 to 6:
+```
+Line values - Transform - Ln 
+```
+Look at the line weights: 
+```
+22. Natural Logarithm of line values of N20 (253)
+==============================================================================
+Lowest value of line:               0.69314718
+Highest value of line:              2.63905733
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                1.0000]          556     58.0982          556   58.0982
+ (                1.0000 ...                2.0000]          304     31.7659          860   89.8642
+ (                2.0000 ...                3.0000]           97     10.1358          957  100.0000
+ (                3.0000 ...                2.6391]            0      0.0000          957  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      957    100.0000
+```
+- Recode: 
+```
+23. Recoded N22 [1 2 3] (253)
+==============================================================================
+Lowest value of line:               1.00000000
+Highest value of line:              3.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                1.0000]          556     58.0982          556   58.0982
+ (                1.0000 ...                2.0000]          304     31.7659          860   89.8642
+ (                2.0000 ...                3.0000]           97     10.1358          957  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      957    100.0000
+```
+
+```
+Create complete cluster     
+Operations - Network + Cluster - Dissimilarity - Network Based - d5      
+```
+Got [dendro](https://github.com/Daria-Maltseva/blockmodeling/blob/master/Dendrogram.eps)     
+```
+Hierarchy - Closed 3 clusters     
+Hierarchy - Make Partition 
+Extract network as matrix with partition and permutation
+```
+Got [matrix](https://github.com/Daria-Maltseva/blockmodeling/blob/master/Matrix.eps)
