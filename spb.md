@@ -311,16 +311,24 @@ The groups are the same, but the line values are different.
 ```
 # Blockmodeling 
 ### Indirect approach
-
 ```
 Create complete cluster     
 Operations - Network + Cluster - Dissimilarity - Network Based - d5      
 ```
-Got [dendro]()  
+Got [dendro](https://github.com/Daria-Maltseva/blockmodeling/blob/master/dendra_soc.eps)  
 We can choose from 2 to 7 clusters   
 ```
 Hierarchy - Closed 3 clusters     
 Hierarchy - Make Partition 
 Extract network as matrix with partition and permutation
 ```
-Got [matrix]()
+Got [matrix](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_soc.eps)
+
+### Direct approach (structural eqivalence)
+```
+Network - Create partition - Blockmodeling - Random start   
+100 repetitions - 2 clusters     
+```
+```
+    
+```
