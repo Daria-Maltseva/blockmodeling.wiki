@@ -417,3 +417,53 @@ Final Error Matrix:
 Final error = 1860.000
     
 ```
+```
+100 repetitions, 4 clusters
+```
+```
+ Time spent:  0:33:23
+
+------------------------------------------------------------------------------
+Blockmodeling using network: 2. Normalize line values of N1 according to their Max (253)
+------------------------------------------------------------------------------
+Model2 description: Structural Equivalence
+------------------------------------------------------------------------------
+
+Image matrix definition:
+
+                   1                2                3                4
+-----------------------------------------------------------------------
+ 1:        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 2:        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 3:        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 4:        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+
+Image matrix penalties:
+
+                   1                2                3                4
+-----------------------------------------------------------------------
+ 1:                1                1                1                1
+ 2:                1                1                1                1
+ 3:                1                1                1                1
+ 4:                1                1                1                1
+
+
+Final Image Matrix: 
+
+         1   2   3   4
+     1  com com  -   - 
+     2  com  -   -   - 
+     3   -   -  com  - 
+     4   -   -   -   - 
+
+
+Final Error Matrix: 
+
+           1    2    3    4
+     1     0   15    7   59
+     2    15   32   10  125
+     3     7   10    6   76
+     4    59  125   76 1196
+
+Final error = 1818.000
+```
