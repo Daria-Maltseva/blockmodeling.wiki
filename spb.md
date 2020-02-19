@@ -329,6 +329,50 @@ Got [matrix](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_soc
 Network - Create partition - Blockmodeling - Random start   
 100 repetitions - 2 clusters     
 ```
+
+```
+Time spent:  0:11:14
+
+------------------------------------------------------------------------------
+Blockmodeling using network: 2. Normalize line values of N1 according to their Max (253)
+------------------------------------------------------------------------------
+Model2 description: Structural Equivalence
+------------------------------------------------------------------------------
+
+Image matrix definition:
+
+                   1                2
+-------------------------------------
+ 1:        [ -  com]        [ -  com]
+ 2:        [ -  com]        [ -  com]
+
+Image matrix penalties:
+
+                   1                2
+-------------------------------------
+ 1:                1                1
+ 2:                1                1
+
+
+Final Image Matrix: 
+
+         1   2
+     1  com  - 
+     2   -   - 
+
+
+Final Error Matrix: 
+
+           1    2
+     1    20  128
+     2   128 1606
+
+Final error = 1882.000
+```
+
+```
+100 repetitions - 3 clusters     
+```
 ```
     
 ```
