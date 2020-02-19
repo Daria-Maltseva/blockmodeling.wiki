@@ -242,8 +242,9 @@ Extract network as matrix with partition and permutation
 ```
 Got [matrix](https://github.com/Daria-Maltseva/blockmodeling/blob/master/Matrix.eps)
 
-#Normalisation
+# Normalization
 ### Aryuna's comments
+
 Taking the network with 6 points of line values
 ```
          Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
@@ -257,3 +258,69 @@ Taking the network with 6 points of line values
 ---------------------------------------------------------------------------------------------------
   Total                                                      957    100.0000
 ```
+According to the book (Exploratory Social Network Analysis with Pajek), there are several options of normalization. 
+There are two options for one-mode network, first is dividing the number of paths containing a vertex or a line by the **maximum** found among the vertices or lines. This method is useful if all traversal weights according to flow are low. Second method is to use a **log**, which is useful all traversal weights according to flow are very high. In our network, the flow is low, so we will use normalization by the maximum found.
+```
+Network - Create new network - Transform - Line Values - Normalize - Max 
+There is also option to use SUM, but I don't know what it is exactly.
+```
+```
+==============================================================================
+2. Normalize line values of N1 according to their Max (253)
+==============================================================================
+Lowest value of line:               0.16666667
+Highest value of line:              1.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.1667]          563     58.8297          563   58.8297
+ (                0.1667 ...                0.4444]          215     22.4660          778   81.2957
+ (                0.4444 ...                0.7222]          152     15.8830          930   97.1787
+ (                0.7222 ...                1.0000]           27      2.8213          957  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      957    100.0000
+
+```
+```
+So, we see that first two groups are the same, the third group contains 3 and 4 from original, and the fourth group contains 5 and 6 types of relationships. 
+```
+```
+Then, I checked SUM option
+Network - Create new network - Transform - Line Values - Normalize - Sum 
+```
+
+```
+==============================================================================
+3. Normalize line values of N1 according to their Sum (253)
+==============================================================================
+Lowest value of line:               0.00060533
+Highest value of line:              0.00363196
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0006]          563     58.8297          563   58.8297
+ (                0.0006 ...                0.0016]          215     22.4660          778   81.2957
+ (                0.0016 ...                0.0026]          152     15.8830          930   97.1787
+ (                0.0026 ...                0.0036]           27      2.8213          957  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      957    100.0000
+```
+
+```
+The groups are the same, but the line values are different.
+```
+# Blockmodeling 
+### Indirect approach
+
+```
+Create complete cluster     
+Operations - Network + Cluster - Dissimilarity - Network Based - d5      
+```
+Got [dendro]()  
+We can choose from 2 to 7 clusters   
+```
+Hierarchy - Closed 3 clusters     
+Hierarchy - Make Partition 
+Extract network as matrix with partition and permutation
+```
+Got [matrix]()
