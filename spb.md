@@ -241,3 +241,19 @@ Hierarchy - Make Partition
 Extract network as matrix with partition and permutation
 ```
 Got [matrix](https://github.com/Daria-Maltseva/blockmodeling/blob/master/Matrix.eps)
+
+#Normalisation
+### Aryuna's comments
+Taking the network with 6 points of line values
+```
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                1.0000]          563     58.8297          563   58.8297
+ (                1.0000 ...                2.0000]          215     22.4660          778   81.2957
+ (                2.0000 ...                3.0000]           89      9.2999          867   90.5956
+ (                3.0000 ...                4.0000]           63      6.5831          930   97.1787
+ (                4.0000 ...                5.0000]           22      2.2989          952   99.4775
+ (                5.0000 ...                6.0000]            5      0.5225          957  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      957    100.0000
+```
