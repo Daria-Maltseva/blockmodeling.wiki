@@ -193,6 +193,7 @@ Highest value of line:             14.00000000
 ```
 # Blockmodeling 
 ## Structural equivalence (indirect approach)
+### This is for 'SPb_combined`
 Obtained network with line values from 1 to 6:
 ```
 Line values - Transform - Ln 
