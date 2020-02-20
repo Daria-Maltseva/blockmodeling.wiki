@@ -467,3 +467,57 @@ Final Error Matrix:
 
 Final error = 1818.000
 ```
+```
+100 repetitions, 5 clusters
+```
+```
+ Time spent:  0:49:06
+
+------------------------------------------------------------------------------
+Blockmodeling using network: 2. Normalize line values of N1 according to their Max (253)
+------------------------------------------------------------------------------
+Model2 description: Structural Equivalence
+------------------------------------------------------------------------------
+
+Image matrix definition:
+
+                   1                2                3                4                5
+----------------------------------------------------------------------------------------
+ 1:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 2:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 3:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 4:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 5:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+
+Image matrix penalties:
+
+                   1                2                3                4                5
+----------------------------------------------------------------------------------------
+ 1:                1                1                1                1                1
+ 2:                1                1                1                1                1
+ 3:                1                1                1                1                1
+ 4:                1                1                1                1                1
+ 5:                1                1                1                1                1
+
+
+Final Image Matrix: 
+
+         1   2   3   4   5
+     1  com  -   -   -   - 
+     2   -   -  com  -   - 
+     3   -  com  -   -   - 
+     4   -   -   -  com  - 
+     5   -   -   -   -   - 
+
+
+Final Error Matrix: 
+
+           1    2    3    4    5
+     1     2    0    3    6   41
+     2     0    0    0    0    0
+     3     3    0  204    6  241
+     4     6    0    6    6   74
+     5    41    0  241   74  822
+
+Final error = 1776.000
+```
