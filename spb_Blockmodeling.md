@@ -1,0 +1,118 @@
+# Data normalization 
+### Comments of Aryuna
+We got the following network:
+Taking the network with 6 points of line values
+```
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                1.0000]          563     58.8297          563   58.8297
+ (                1.0000 ...                2.0000]          215     22.4660          778   81.2957
+ (                2.0000 ...                3.0000]           89      9.2999          867   90.5956
+ (                3.0000 ...                4.0000]           63      6.5831          930   97.1787
+ (                4.0000 ...                5.0000]           22      2.2989          952   99.4775
+ (                5.0000 ...                6.0000]            5      0.5225          957  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      957    100.0000
+```
+
+```
+Network - Create new network - Transform - Line Values - Normalize - Max 
+```
+```
+==============================================================================
+2. Normalize line values of N1 according to their Max (253)
+==============================================================================
+Lowest value of line:               0.16666667
+Highest value of line:              1.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.1667]          563     58.8297          563   58.8297
+ (                0.1667 ...                0.4444]          215     22.4660          778   81.2957
+ (                0.4444 ...                0.7222]          152     15.8830          930   97.1787
+ (                0.7222 ...                1.0000]           27      2.8213          957  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      957    100.0000
+
+```
+Then, I recoded values of network
+```
+Network - Create new network - Transform - Line values - Recode [0.2, 0.4, 0.7, 1]
+```
+```
+==============================================================================
+3. Recoded N2 [0.2 0.4 0.7 1] (253)
+==============================================================================
+Lowest value of line:               1.00000000
+Highest value of line:              4.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                1.0000]          563     58.8297          563   58.8297
+ (                1.0000 ...                2.0000]          215     22.4660          778   81.2957
+ (                2.0000 ...                3.0000]          152     15.8830          930   97.1787
+ (                3.0000 ...                4.0000]           27      2.8213          957  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      957    100.0000
+
+```
+# Blockmodeling 
+### Indirect approach
+```
+Create complete cluster     
+Operations - Network + Cluster - Dissimilarity - Network Based - d5      
+```
+Got [dendro](https://github.com/Daria-Maltseva/blockmodeling/blob/master/dendra_soc_%20recoded.eps)  
+We can choose from 2 to 6 clusters   
+```
+Hierarchy - Closed 5 clusters     
+Hierarchy - Make Partition 
+Extract network as matrix with partition and permutation
+```
+Got [matrix](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_soc_rec_5%20clusters.eps)
+
+### Direct approach (structural eqivalence)
+```
+Network - Create partition - Blockmodeling - Random start       
+```
+300 repetitions - 2 clusters
+
+```
+Time spent:  0:33:37
+
+------------------------------------------------------------------------------
+Blockmodeling using network: 3. Recoded N2 [0.2 0.4 0.7 1] (253)
+------------------------------------------------------------------------------
+Model2 description: Structural Equivalence
+------------------------------------------------------------------------------
+
+Image matrix definition:
+
+                   1                2
+-------------------------------------
+ 1:        [ -  com]        [ -  com]
+ 2:        [ -  com]        [ -  com]
+
+Image matrix penalties:
+
+                   1                2
+-------------------------------------
+ 1:                1                1
+ 2:                1                1
+
+
+Final Image Matrix (for the first obtained solution): 
+
+         1   2
+     1  com  - 
+     2   -   - 
+
+
+Final Error Matrix (for the first obtained solution): 
+
+           1    2
+     1    20  128
+     2   128 1606
+
+Final error = 1882.000 (2 solutions)
+```
