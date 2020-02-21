@@ -116,3 +116,8 @@ Final Error Matrix (for the first obtained solution):
 
 Final error = 1882.000 (2 solutions)
 ```
+Then, I tried to do matrix pictures
+```
+File - Network - Export as Matrix to - EPS - Using partition - Structural
+```
+Got [matrix]( )  
