@@ -120,4 +120,7 @@ Then, I tried to do matrix pictures
 ```
 File - Network - Export as Matrix to - EPS - Using partition - Structural
 ```
-Got [matrix]( )  
+Got [matrix for 1 cluster]( https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_soc_rec_dir_2%20clusters.eps)  
+Got [matrix for 2 cluster]( https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_soc_rec_dir_2%20clusters2.eps)
+
+Don't know how to do overall matrix:( 
