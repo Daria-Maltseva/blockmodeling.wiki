@@ -124,3 +124,49 @@ Got [matrix for 1 cluster]( https://github.com/Daria-Maltseva/blockmodeling/blob
 Got [matrix for 2 cluster]( https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_soc_rec_dir_2%20clusters2.eps)
 
 Don't know how to do overall matrix:( 
+300 repetitions - 3 clusters
+
+```
+Time spent:  1:05:14
+
+------------------------------------------------------------------------------
+Blockmodeling using network: 3. Recoded N2 [0.2 0.4 0.7 1] (253)
+------------------------------------------------------------------------------
+Model2 description: Structural Equivalence
+------------------------------------------------------------------------------
+
+Image matrix definition:
+
+                   1                2                3
+------------------------------------------------------
+ 1:        [ -  com]        [ -  com]        [ -  com]
+ 2:        [ -  com]        [ -  com]        [ -  com]
+ 3:        [ -  com]        [ -  com]        [ -  com]
+
+Image matrix penalties:
+
+                   1                2                3
+------------------------------------------------------
+ 1:                1                1                1
+ 2:                1                1                1
+ 3:                1                1                1
+
+
+Final Image Matrix: 
+
+         1   2   3
+     1   -  com  - 
+     2  com  -   - 
+     3   -   -   - 
+
+
+Final Error Matrix: 
+
+           1    2    3
+     1     0    0    0
+     2     0  170  208
+     3     0  208 1256
+
+Final error = 1842.000
+
+```
