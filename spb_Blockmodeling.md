@@ -675,39 +675,13 @@ Final error = 1688.000
 
 
 Got [matrix 2 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_2.eps)
-Got [matrix 3 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_3.eps)
-
-
-Matrix 3 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_3.eps)
-
-Matrix 4 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_4.eps)
-
-Matrix 5 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_5.eps)
-
-Matrix 6 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_6.eps)
-
-Matrix 7 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_7.eps)
-
-Matrix 8 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_8.eps)
-
-Matrix 9 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_9.eps)
-
-Matrix 10 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_10.eps)
-
-Matrix 11 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_11.eps)
-
-Matrix 12 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_12.eps)
-
-
-
-
+[matrix 3 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_3.eps)
+[matrix 4 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_4.eps)
+[matrix 5 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_5.eps)
+[matrix 6 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_6.eps)
+[matrix 7 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_7.eps)
+[matrix 8 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_8.eps)
+[matrix 9 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_9.eps)
+[matrix 10 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_10.eps)
+[matrix 11 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_11.eps)
+[matrix 12 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_12.eps)
