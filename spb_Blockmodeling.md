@@ -673,8 +673,10 @@ Final error = 1688.000
 ![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/%D0%BA%D1%80%D0%B8%D1%82%D0%B5%D1%80%D1%84%D1%83.PNG)
 
 
-Matrix 2 clusters
-![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_2.eps)
+
+Got [matrix 2 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_2.eps)
+Got [matrix 3 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_3.eps)
+
 
 Matrix 3 clusters
 ![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_3.eps)
