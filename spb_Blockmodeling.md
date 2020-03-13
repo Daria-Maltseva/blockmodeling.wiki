@@ -671,3 +671,41 @@ Final error = 1688.000
 ```
 
 ![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/%D0%BA%D1%80%D0%B8%D1%82%D0%B5%D1%80%D1%84%D1%83.PNG)
+
+
+Matrix 2 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_2.eps)
+
+Matrix 3 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_3.eps)
+
+Matrix 4 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_4.eps)
+
+Matrix 5 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_5.eps)
+
+Matrix 6 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_6.eps)
+
+Matrix 7 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_7.eps)
+
+Matrix 8 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_8.eps)
+
+Matrix 9 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_9.eps)
+
+Matrix 10 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_10.eps)
+
+Matrix 11 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_11.eps)
+
+Matrix 12 clusters
+![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_12.eps)
+
+
+
+
