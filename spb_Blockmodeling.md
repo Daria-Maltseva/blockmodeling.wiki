@@ -750,6 +750,91 @@ Final Error Matrix:
 Final error = 1670.000
 
 ```
+13 clusters
+```
+Time spent:  8:19:02
+
+------------------------------------------------------------------------------
+Blockmodeling using network: 8. Recoded N2 [0.2 0.4 0.7 1] (253)
+------------------------------------------------------------------------------
+Model2 description: Structural Equivalence
+------------------------------------------------------------------------------
+
+Image matrix definition:
+
+                   1                2                3                4                5                6                7                8                9               10               11               12               13
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 1:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 2:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 3:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 4:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 5:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 6:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 7:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 8:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 9:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+10:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+11:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+12:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+13:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+
+Image matrix penalties:
+
+                   1                2                3                4                5                6                7                8                9               10               11               12               13
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 1:                1                1                1                1                1                1                1                1                1                1                1                1                1
+ 2:                1                1                1                1                1                1                1                1                1                1                1                1                1
+ 3:                1                1                1                1                1                1                1                1                1                1                1                1                1
+ 4:                1                1                1                1                1                1                1                1                1                1                1                1                1
+ 5:                1                1                1                1                1                1                1                1                1                1                1                1                1
+ 6:                1                1                1                1                1                1                1                1                1                1                1                1                1
+ 7:                1                1                1                1                1                1                1                1                1                1                1                1                1
+ 8:                1                1                1                1                1                1                1                1                1                1                1                1                1
+ 9:                1                1                1                1                1                1                1                1                1                1                1                1                1
+10:                1                1                1                1                1                1                1                1                1                1                1                1                1
+11:                1                1                1                1                1                1                1                1                1                1                1                1                1
+12:                1                1                1                1                1                1                1                1                1                1                1                1                1
+13:                1                1                1                1                1                1                1                1                1                1                1                1                1
+
+
+Final Image Matrix: 
+
+         1   2   3   4   5   6   7   8   9  10  11  12  13
+     1   -   -  com  -   -   -   -   -   -   -   -   -   - 
+     2   -   -   -   -  com  -   -   -   -   -   -   -   - 
+     3  com  -   -   -   -   -   -   -   -   -   -   -   - 
+     4   -   -   -  com com  -   -   -   -   -   -   -   - 
+     5   -  com  -  com  -   -  com  -  com  -   -   -   - 
+     6   -   -   -   -   -  com  -   -   -   -   -   -   - 
+     7   -   -   -   -  com  -  com  -   -   -   -   -   - 
+     8   -   -   -   -   -   -   -  com  -   -   -   -   - 
+     9   -   -   -   -  com  -   -   -  com  -   -   -   - 
+    10   -   -   -   -   -   -   -   -   -  com  -   -   - 
+    11   -   -   -   -   -   -   -   -   -   -  com  -   - 
+    12   -   -   -   -   -   -   -   -   -   -   -  com  - 
+    13   -   -   -   -   -   -   -   -   -   -   -   -   - 
+
+
+Final Error Matrix: 
+
+           1    2    3    4    5    6    7    8    9   10   11   12   13
+     1   106    5    0    8    1    2    0    8    8    2   10   24   94
+     2     5   84    0   13    0    3    6    0   22    4    2    3  121
+     3     0    0    0    0    0    0    0    0    0    0    1    2    0
+     4     8   13    0    2    0    1    1    0    2    3    0    3   41
+     5     1    0    0    0    0    0    0    0    0    0    0    0    0
+     6     2    3    0    1    0    0    0    0    1    0    0    0    9
+     7     0    6    0    1    0    0    0    0    2    0    0    0    4
+     8     8    0    0    0    0    0    0    0    0    0    0    0    3
+     9     8   22    0    2    0    1    2    0    2    0    0    1   29
+    10     2    4    0    3    0    0    0    0    0    2    0    0   10
+    11    10    2    1    0    0    0    0    0    0    0    4    9   36
+    12    24    3    2    3    0    0    0    0    1    0    9   12   47
+    13    94  121    0   41    0    9    4    3   29   10   36   47  382
+
+Final error = 1676.000
+
+```
 ![](https://github.com/Daria-Maltseva/blockmodeling/blob/master/%D0%BA%D1%80%D0%B8%D1%82%D0%B5%D1%80%D1%84%D1%83.PNG)
 
 
@@ -765,3 +850,4 @@ Got [matrix 2 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/mas
 [matrix 10 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_10.eps)
 [matrix 11 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_11.eps)
 [matrix 12 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_12.eps)
+[matrix 13 clusters](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_dir_13.eps)
