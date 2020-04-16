@@ -326,8 +326,8 @@ Got [matrix](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_soc
 
 ### Optimization 
 We decided to optimize 5 clusters:    
-'Sociologists_SPb_best_recoded.net (253)`
-`5 clusters.clu (253)`
+`Sociologists_SPb_best_recoded.net (253)`      
+`5 clusters.clu (253)`     
 ```
 Network - Create partition - Blockmodeling* - Optimize partition
 ```
