@@ -310,7 +310,7 @@ Highest value of line:              0.00363196
 The groups are the same, but the line values are different.
 ```
 # Blockmodeling 
-### Indirect approach
+## Indirect approach
 ```
 Create complete cluster     
 Operations - Network + Cluster - Dissimilarity - Network Based - d5      
@@ -324,7 +324,87 @@ Extract network as matrix with partition and permutation
 ```
 Got [matrix](https://github.com/Daria-Maltseva/blockmodeling/blob/master/mat_soc.eps)
 
-### Direct approach (structural eqivalence)
+### Optimization 
+We decided to optimize 5 clusters:    
+'Sociologists_SPb_best_recoded.net (253)`
+`5 clusters.clu (253)`
+```
+Network - Create partition - Blockmodeling* - Optimize partition
+```
+We have chosen the option `Structural equivalence`
+```
+------------------------------------------------------------------------------
+Blockmodeling using network: 1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Блокмоделинг\Анализ данных\Sociologists_SPb_best_recoded.net (253)
+------------------------------------------------------------------------------
+Model2 description: Structural Equivalence
+------------------------------------------------------------------------------
+
+Image matrix definition:
+
+                   1                2                3                4                5
+----------------------------------------------------------------------------------------
+ 1:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 2:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 3:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 4:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 5:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+
+Image matrix penalties:
+
+                   1                2                3                4                5
+----------------------------------------------------------------------------------------
+ 1:                1                1                1                1                1
+ 2:                1                1                1                1                1
+ 3:                1                1                1                1                1
+ 4:                1                1                1                1                1
+ 5:                1                1                1                1                1
+
+
+Initial Image Matrix: 
+
+         1   2   3   4   5
+     1   -   -   -   -   - 
+     2   -   -   -   -   - 
+     3   -   -   -   -   - 
+     4   -   -   -   -   - 
+     5   -   -   -   -   - 
+
+
+Initial Error Matrix: 
+
+           1    2    3    4    5
+     1   356  136   29   30  101
+     2   136  278   17   17   25
+     3    29   17   16    6   57
+     4    30   17    6   50   40
+     5   101   25   57   40  298
+
+Initial error = 1914.000
+
+
+Final Image Matrix: 
+
+         1   2   3   4   5
+     1   -   -   -   -   - 
+     2   -   -   -   -   - 
+     3   -   -   -   -   - 
+     4   -   -   -   -   - 
+     5   -   -   -   -   - 
+
+
+Final Error Matrix: 
+
+           1    2    3    4    5
+     1   356  136   29   30  101
+     2   136  278   17   17   25
+     3    29   17   16    6   57
+     4    30   17    6   50   40
+     5   101   25   57   40  298
+
+Final error = 1914.000
+```
+
+## Direct approach (structural eqivalence)
 ```
 Network - Create partition - Blockmodeling - Random start   
 100 repetitions - 2 clusters     
